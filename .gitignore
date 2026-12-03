@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# Jeux de données bruts (re-téléchargeables avec scripts/download_data.py)
+data/nsl_kdd/
+data/unsw_nb15/
+data/bot_iot/

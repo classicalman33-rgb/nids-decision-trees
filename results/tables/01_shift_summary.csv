@@ -1,0 +1,3 @@
+dataset,mean_KS,max_KS,top_shifted_feature
+nsl_kdd,0.07057886542280575,0.22603042832969988,dst_host_rerror_rate
+unsw_nb15,0.05192756108911417,0.11259067066801132,sinpkt

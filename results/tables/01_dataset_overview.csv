@@ -1,0 +1,3 @@
+dataset,n_train,n_test,n_features,n_classes,imbalance_ratio_train
+nsl_kdd,125973,22544,41,5,1295.1
+unsw_nb15,175341,82332,42,10,430.8

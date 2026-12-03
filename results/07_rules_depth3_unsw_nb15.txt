@@ -1,0 +1,19 @@
+|--- ct_dst_sport_ltm <= 4.50
+|   |--- sttl <= 61.00
+|   |   |--- sinpkt <= 0.00
+|   |   |   |--- class: Normal
+|   |   |--- sinpkt >  0.00
+|   |   |   |--- class: Normal
+|   |--- sttl >  61.00
+|   |   |--- dbytes <= 1463.00
+|   |   |   |--- class: Exploits
+|   |   |--- dbytes >  1463.00
+|   |   |   |--- class: Exploits
+|--- ct_dst_sport_ltm >  4.50
+|   |--- sbytes <= 143.00
+|   |   |--- class: Generic
+|   |--- sbytes >  143.00
+|   |   |--- sbytes <= 431.50
+|   |   |   |--- class: Exploits
+|   |   |--- sbytes >  431.50
+|   |   |   |--- class: Fuzzers
